@@ -1,0 +1,71 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "Xx2014xX.auto-decorate",
+	"name": "Auto Decorate",
+	"version": "1.0.0",
+	"developer": "Xx2014xX",
+	"description": "Decora automáticamente tu nivel en el editor con fondo, efectos, partículas y decoración usando solo objetos nativos.",
+	"repository": "https://github.com/Xx2014xX/auto-decorate",
+	"tags": ["editor", "customization", "utility"],
+	"settings": {
+		"style": {
+			"name": "Estilo por defecto",
+			"description": "Estilo preseleccionado al abrir el popup del editor.",
+			"type": "string",
+			"default": "Neon",
+			"one-of": ["Void", "Neon", "8-Bit", "Lava", "Space", "1.0", "Cueva", "Caos", "Beach"]
+		},
+		"layer-background": {
+			"name": "Capa: Fondo",
+			"description": "Colores de fondo/suelo y objetos atravesables en capas bajas.",
+			"type": "bool",
+			"default": true
+		},
+		"layer-particles": {
+			"name": "Capa: Partículas",
+			"description": "Objetos de partícula nativos.",
+			"type": "bool",
+			"default": true
+		},
+		"layer-effects": {
+			"name": "Capa: Efectos",
+			"description": "Triggers de pulso, movimiento, alpha, zoom y shake.",
+			"type": "bool",
+			"default": true
+		},
+		"layer-decoration": {
+			"name": "Capa: Decoración",
+			"description": "Bloques decorativos atravesables.",
+			"type": "bool",
+			"default": true
+		},
+		"density": {
+			"name": "Densidad",
+			"description": "Multiplicador de cantidad de objetos (0.25 = baja, 1 = media, 2 = alta).",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.25,
+			"max": 2.0,
+			"control": { "slider": true }
+		},
+		"seed": {
+			"name": "Semilla",
+			"description": "Misma semilla + mismo estilo + mismo nivel = mismo resultado.",
+			"type": "int",
+			"default": 1337,
+			"min": 0,
+			"max": 999999
+		},
+		"max-objects": {
+			"name": "Máximo de objetos por aplicación",
+			"description": "Tope de seguridad para no acercarte al límite de objetos del nivel.",
+			"type": "int",
+			"default": 3000,
+			"min": 200,
+			"max": 20000
+		}
+	}
+}
